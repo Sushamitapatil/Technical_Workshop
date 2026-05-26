@@ -1,8 +1,3 @@
-Then don’t mention Tic-Tac-Toe and Escape Room in the `Technical_Workshop` repository README.
-Keep it focused only on the workshop content and training.
-
-You can use this professional README instead:
-
 # Technical Workshop
 
 This repository contains materials, practice programs, and technical work completed during a 5-Day Technical Training Program conducted by DLithe.
