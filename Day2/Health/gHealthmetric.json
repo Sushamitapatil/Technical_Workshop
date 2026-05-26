@@ -1,0 +1,38 @@
+{
+    "1": {
+        "name": "Nanda",
+        "age": 28,
+        "gender": "female",
+        "date": "2026-04-22 15:08",
+        "weight": 70,
+        "bmi": 27.3,
+        "bmr": 1399.0,
+        "muscleRate": 46.3,
+        "fatRate": 33.8,
+        "bodyAge": 33
+    },
+    "2": {
+        "name": "Mallari",
+        "age": 38,
+        "gender": "male",
+        "date": "2026-04-22 15:16",
+        "weight": 88,
+        "bmi": 27.2,
+        "bmr": 1820.0,
+        "muscleRate": 65.8,
+        "fatRate": 25.2,
+        "bodyAge": 43
+    },
+    "3": {
+        "name": "Sushant",
+        "age": 20,
+        "gender": "male",
+        "date": "2026-04-22 15:09",
+        "weight": 95,
+        "bmi": 29.3,
+        "bmr": 1980.0,
+        "muscleRate": 72.6,
+        "fatRate": 23.6,
+        "bodyAge": 25
+    }
+}
